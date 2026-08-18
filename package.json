@@ -1,0 +1,35 @@
+{
+  "name": "@karz/baileys",
+  "version": "1.0.0",
+  "description": "WhatsApp Web API wrapper — Karz Edition (fork of @whiskeysockets/baileys)",
+  "main": "index.js",
+  "author": "Karz <karz@xentrax.id>",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "karz",
+    "xentrax",
+    "wa-api"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Karz-XENTRAX/baileys"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "axios": "^1.8.4",
+    "body-parser": "^2.2.0",
+    "chalk": "^5.4.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "pino": "^9.6.0",
+    "socket.io": "^4.8.1",
+    "ssh2": "^1.16.0",
+    "ws": "^8.18.3"
+  }
+}
